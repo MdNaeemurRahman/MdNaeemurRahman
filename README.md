@@ -1,12 +1,17 @@
 # 👋 Hi, I'm Naeemur Rahman
 
-**Security developer and applied AI researcher.** I build LLM tools for security work, such as agents, MCP servers and retrieval pipelines, and I measure whether they actually work.
+### 🚀 Security Engineer & Researcher | Security Analyst | Threat Detection & Incident Analysis | AI for Security | Open-Source Contributor
 
-## About me
+I investigate malicious URLs, Android malware and scam campaigns, write detection rules, and research how locally run LLMs can help detect and respond to security incidents.
 
-- 🔬 Doctoral research in cyber security: fine-tuned, locally run LLMs for anomaly detection, threat prediction and incident response, with privacy in mind.
-- 📄 First author of a published paper on querying malware network captures with local LLMs and RAG.
-- 🎓 M.Sc. in Cyber Security, with a minor in Data Analytics.
+## 🧑‍💻 About me
+
+- 🔍 **Threat research:** malicious URL and phishing analysis, Android malware, IOCs, and tracking scam campaigns with threat intelligence and OSINT.
+- 🛡️ **Detection and response:** detection rules, incident and alert triage, log and network traffic analysis, threat hunting.
+- 🤖 **AI for security:** LLM and MCP tools that bring automation into threat analysis.
+- 🔬 **Doctoral research** in cyber security: fine-tuned, locally deployed LLMs that detect anomalies, predict threats and support incident response in real time, with privacy in mind.
+- 🔐 **Security testing:** web and API testing (OWASP API Security Top 10), ethical hacking, network security, digital forensics and secure containerization.
+- 🧑‍🏫 **Teaching and labs:** created training materials, mentored students in ethical hacking courses, built Docker labs and maintained a VMware ESXi environment with 200+ Linux VMs.
 
 ## 🛠️ Skills
 
@@ -21,19 +26,42 @@
 
 | Area | Skills |
 |---|---|
-| **AI and LLMs** | LLM integration, Model Context Protocol (MCP), AI agents, RAG, prompt engineering, LLM evaluation, vector databases, LangChain, Ollama, open models (Llama, Mistral, Falcon) |
-| **Security** | Threat intelligence, OSINT, IOC analysis, detection rules, web and API security testing (OWASP API Top 10), Android malware analysis, reverse engineering, incident triage, digital forensics |
-| **Programming** | Python (pandas, scikit-learn), JavaScript, React, Java, Kotlin, Bash, SQL |
-| **Tools and infrastructure** | Claude Code, Git, Docker, Linux, AWS, OpenSearch, VMware ESXi, Burp Suite, Postman, Nmap |
+| **AI and LLMs** | LLM integration, MCP servers and tooling, AI agents, RAG, prompt engineering, LangChain, Ollama, local LLMs (Llama, Mistral, Falcon), vector databases (Chroma) |
+| **Threat intelligence** | OSINT, campaign and scam infrastructure tracking, intelligence reporting, IOC analysis, malicious URL and phishing analysis, Android malware analysis, reverse engineering, detection rule writing, VirusTotal, ScamAdviser |
+| **Incident and forensics** | Incident and alert triage, network traffic analysis, log analysis, digital forensics fundamentals, threat hunting in telemetry data |
+| **Offensive security** | Reconnaissance, network scanning, exploitation, web and API security testing (OWASP), social engineering, CTFs |
+| **Security tools** | Nmap, Burp Suite, Wireshark, Metasploit, MSFvenom, Postman |
+| **Data and querying** | OpenSearch (queries and dashboards), AWS Athena (SQL), AWS CloudWatch, pandas |
+| **Programming** | Python (pandas, scikit-learn), Kotlin, Java, JavaScript, React (basic), HTML/CSS |
+| **Infrastructure and tools** | Linux (Ubuntu, Kali, Parrot), Docker (Compose, networking, Swarm), VMware ESXi, VirtualBox, Kasm, deployment automation, Windows, macOS, Git, GitHub, GitLab, Jira |
+
+## 📄 Publications
+
+- [A Privacy-Preserving Framework for Cyber Incident Analysis from Network Packets Using Large Language Models](https://ieeexplore.ieee.org/document/11536475), presented at IEEE CAI 2026, Granada, Spain.
+- [LLM-Augmented Approach for Learning of Human-Centric Cybersecurity](https://doi.org/10.1007/978-3-032-12313-8_12), 2026.
 
 ## 🚀 Projects
 
 - **[PhishScope](https://github.com/MdNaeemurRahman/PhishScope)**: a phishing URL triage agent. An MCP server gathers evidence, Claude weighs it, and code checks every cited fact. A research prototype.
 - **[Ollama with Open WebUI](https://github.com/MdNaeemurRahman/Ollama-with-WebUI-Docker-Setup)**: a Docker Compose setup for running local LLMs, with or without a GPU.
-- **RAG course chatbot**: answers student questions for an ethical hacking course with a local Llama model, LangChain, Ollama and Chroma.
-- **Memory anomaly detection**: a team capstone evaluating machine learning on Linux kernel memory anomalies.
+- **RAG course chatbot**: answers student questions for an ethical hacking course with a local Llama 3 model, LangChain, Ollama embeddings and Chroma.
+- **ML-based memory anomaly detection**: a team of four evaluating machine learning for detecting memory anomalies in the Linux kernel of a next-generation firewall.
 - **[GenerateCallGraph](https://github.com/MdNaeemurRahman/GenerateCallGraph)**: SVG call graphs from Linux kernel source.
 - **[Covid-19 Tracker](https://github.com/MdNaeemurRahman/Covid-19-Tracker)** and **[Blog website](https://github.com/MdNaeemurRahman/BlogWebsite)**: earlier React projects.
+
+## 🎓 Education
+
+- **Doctor of Science (Tech.) in Cyber Security**, 2025 to present (expected 2028)
+- **M.Sc. in ICT: Cyber Security**, minor in Data Analytics, 2022 to 2024
+- **B.Sc. in ICT: Cyber Security and Data Science**, 2019 to 2022. Thesis: *Adversarial Machine Learning in Network Intrusion Detection Systems*
+
+## 🏆 Achievements and training
+
+- 🧩 Solved the Disobey 2027 Hacker Puzzle CTF and earned a Hacker ticket
+- 🥉 2nd runner-up in a student network challenge (Network as Code, Smart City and Smart Society)
+- 🇫🇮 Finland Scholarship 2022 to 2024, merit-based
+- 🏅 Academic Excellence Award 2021
+- 📚 Courses (2024): Docker Essentials, Advanced Prompt Engineering, CISSP Cert Prep: Identity and Access Management, Introduction to IAM
 
 ## 📈 GitHub stats
 
@@ -44,4 +72,8 @@
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-naeemur-rahman-51b98b21a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-naeemur-rahman/)
+
+---
+
+_"In cybersecurity, every byte counts! 🌐"_
