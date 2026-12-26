@@ -1,19 +1,15 @@
 # 👋 Hi, I'm Naeemur Rahman
-### 🚀 Cybersecurity | AI Enthusiast | Researcher | Open-Source Contributor
 
-I am a cybersecurity professional with hands-on experience in **ethical hacking**, **AI/LLM applications in security**, and **network security**. My work focuses on solving problems and applying technology to solve real-world problems in cybersecurity.
+**Security developer and applied AI researcher.** I build LLM tools for security work, such as agents, MCP servers and retrieval pipelines, and I measure whether they actually work.
 
----
+## About me
 
-## 🧑‍💻 About Me
-- 🔐 **Cybersecurity enthusiast** with expertise in ethical hacking, network security, and secure containerization.
-- 📊 Passionate about leveraging **AI/ML models** (e.g., LangChain, Llama) for enhanced cybersecurity solutions.
-- 🌱 Currently exploring **Cyber Security**, **AI/LLM** and **Data Analytics** to understand emerging threats.
-- 🎓 M.Sc. in Cybersecurity with a minor in Data Analytics/Data Science, **University of Turku**, Finland | 🇫🇮 Finland Scholarship Awardee.
+- 🔬 Doctoral research in cyber security: fine-tuned, locally run LLMs for anomaly detection, threat prediction and incident response, with privacy in mind.
+- 📄 First author of a published paper on querying malware network captures with local LLMs and RAG.
+- 🎓 M.Sc. in Cyber Security, with a minor in Data Analytics.
 
----
+## 🛠️ Skills
 
-## 🛠️ My Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -23,45 +19,29 @@ I am a cybersecurity professional with hands-on experience in **ethical hacking*
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0033A6?style=for-the-badge&logo=metasploit&logoColor=white)
 
----
+| Area | Skills |
+|---|---|
+| **AI and LLMs** | LLM integration, Model Context Protocol (MCP), AI agents, RAG, prompt engineering, LLM evaluation, vector databases, LangChain, Ollama, open models (Llama, Mistral, Falcon) |
+| **Security** | Threat intelligence, OSINT, IOC analysis, detection rules, web and API security testing (OWASP API Top 10), Android malware analysis, reverse engineering, incident triage, digital forensics |
+| **Programming** | Python (pandas, scikit-learn), JavaScript, React, Java, Kotlin, Bash, SQL |
+| **Tools and infrastructure** | Claude Code, Git, Docker, Linux, AWS, OpenSearch, VMware ESXi, Burp Suite, Postman, Nmap |
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🔹 [Chatbot Using Locally Run LLM](https://github.com/MdNaeemurRahman/Chatbot-LLM)
-- **Technology**: LangChain, Llama, Ollama embeddings.
-- Built a Retrieval-Augmented Generation (RAG) chatbot for the Ethical Hacking course to assist students with course-related queries.
+- **[PhishScope](https://github.com/MdNaeemurRahman/PhishScope)**: a phishing URL triage agent. An MCP server gathers evidence, Claude weighs it, and code checks every cited fact. A research prototype.
+- **[Ollama with Open WebUI](https://github.com/MdNaeemurRahman/Ollama-with-WebUI-Docker-Setup)**: a Docker Compose setup for running local LLMs, with or without a GPU.
+- **RAG course chatbot**: answers student questions for an ethical hacking course with a local Llama model, LangChain, Ollama and Chroma.
+- **Memory anomaly detection**: a team capstone evaluating machine learning on Linux kernel memory anomalies.
+- **[GenerateCallGraph](https://github.com/MdNaeemurRahman/GenerateCallGraph)**: SVG call graphs from Linux kernel source.
+- **[Covid-19 Tracker](https://github.com/MdNaeemurRahman/Covid-19-Tracker)** and **[Blog website](https://github.com/MdNaeemurRahman/BlogWebsite)**: earlier React projects.
 
-### 🔹 [Capstone Project: ML-Based Memory Anomaly Detection](https://github.com/MdNaeemurRahman/Capstone-Project)
-- Developed machine learning solutions for "Network Health & Network Security".
-- Utilized Python, scikit-learn, and pandas for anomaly detection.
+## 📈 GitHub stats
 
-### 🔹 [Covid-19 Tracker](https://github.com/MdNaeemurRahman/Covid-19-Tracker)
-- Created a ReactJS-based web app to track COVID-19 statistics during the pandemic.
+<p>
+  <img src="assets/stats.svg" alt="GitHub activity" width="400">
+  <img src="assets/languages.svg" alt="Main languages" width="400">
+</p>
 
-### 🔹 [Personal Blog Website](https://github.com/MdNaeemurRahman/BlogWebsite)
-- Designed a fully functional blog platform using ReactJS, HTML, and CSS to explore frontend development.
-
----
-
-## 📈 My GitHub Stats
-
-![Naeemur's GitHub stats](https://github-readme-stats.vercel.app/api?username=MdNaeemurRahman&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MdNaeemurRahman&layout=compact&theme=radical)
-
----
-
-## 📫 Connect with Me
+## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-naeemur-rahman-51b98b21a/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MdNaeemurRahman)
-
----
-
-## 💡 Fun Fact
-_"In cybersecurity, every byte counts! 🌐"_
-
----
-
-## 🗂️ Recent Activity
-- Check my LinkedIn :)
-
